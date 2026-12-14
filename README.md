@@ -1,13 +1,10 @@
-# BT
+# Kids-BT 更新发布源
 
-BT 是一个面向 TV 场景的个人学习与自用工具项目，主要用于探索 Kotlin、Swift、电视端交互、媒体播放等功能实现。
+本仓库仅用于发布 KidBT 的公开更新包，供 App 内「检查更新」功能下载使用。
 
-请在遵守相关平台服务条款、法律法规和内容版权要求的前提下，用于学习研究与个人设备测试。
+- **App 更新检查地址**：`https://api.github.com/repos/wshark123/Kids-BT/releases/latest`
+- **下载包**：各 Release 下的 `KidBT-vX-universal.apk`
 
-## 支持平台
+ KidBT 是在原 BT 项目基础上的定制版本。本仓库不保存源码，只保留发布包；历史版本见 Releases。
 
-- **Android TV**：安卓 6.0 及以上 —— `universal.apk`
-- **Android TV**：安卓 4.2 ~ 5.1 —— `universal-api19-22.apk`
-- **Apple TV**：tvOS 15.0 及以上, bt://
-
-> 注：优先安装 `universal.apk`，装不上再试 api19 版本。
+> 说明：这是一个 fork 仓库，为兼容 App 内已有的更新源路径而保留。原项目源码及其 tag 已从本仓库移除，仅保留我们自行发布的 Release。
